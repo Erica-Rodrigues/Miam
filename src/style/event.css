@@ -1,0 +1,20 @@
+.section__events{
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.events__content{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 0 5rem;
+    column-gap: 1rem;
+}
+
+.event{
+    width: 400px;
+    height: 500px;
+}

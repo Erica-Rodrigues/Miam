@@ -1,0 +1,85 @@
+.header__modal{
+    /* background-color: #40E0D0; */
+    /*
+    * Created with https://www.css-gradient.com
+    * Gradient link: https://www.css-gradient.com/?c1=ffffff&c2=40e0d0&gt=r&gd=dtl
+    */
+    background: #FFFFFF;
+    background: radial-gradient(at left top, #FFFFFF, #40E0D0);
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.hidden{
+    display: none;
+}
+.form__header{
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+}
+
+.modal__form{
+    background-color: white;
+    width: 500px;
+    display: flex;
+    flex-direction: column;
+    border-radius: 12px;
+}
+
+.closeModal{
+    color: #40E0D0;
+    border: none;
+    background: none;
+    font-size: 2rem;
+    margin: 1rem 1rem 0 0;
+}
+
+.form__title{
+    align-self: center;
+}
+
+.form{
+    display: flex;
+    flex-direction: column;
+    padding: 1rem 2rem;
+    row-gap: 1rem;
+    font-size: 1rem;
+}
+
+.form__input__modal{
+    height: 40px;
+    border-radius: 5px;
+    border: 1px solid lightgray;
+}
+
+
+.modal{
+    border-radius: 5px;
+    padding-left: 3rem;
+    padding-right: 3rem;
+    width: 50%;
+    text-align: center;
+}
+
+.signup{
+    display: none;
+}
+
+.formInscription {
+    display: flex;
+    flex-direction: row;
+    padding-top: 3rem;
+}
+  
+.btnFormInscri {
+    padding-left: 1rem;
+    border: none;
+    font-size: 1rem;
+    background: none;
+    color: white;
+}

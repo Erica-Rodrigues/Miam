@@ -1,0 +1,63 @@
+.section__chefs{
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(233, 236, 239);
+}
+
+.chefs__content{
+    display: flex;
+    flex-direction: row;
+    column-gap: 3rem;
+    padding: 0 5rem;
+}
+
+.chefs-content__card{
+    width: 400px;
+    height: 500px;
+    overflow: hidden;
+    position: relative;
+}
+
+
+.card__photo{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.content-card__text{
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    row-gap: 0.5rem;
+    padding: 0.5rem 1rem;
+    text-align: center;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.content-card__icons {
+    background-color: white;
+    padding: 0.5rem;
+    position: absolute;
+    top: 5rem;
+    right: 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    transform: translateX(100%);
+    opacity: 0;
+    transition: transform 0.5s ease, opacity 0.5s ease;
+}
+
+.chefs-content__card:hover .content-card__icons {
+    transform: translateX(0);
+    opacity: 1;
+}

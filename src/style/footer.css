@@ -1,0 +1,28 @@
+footer{
+    background-color: black;
+    color: white;
+    padding: 3rem 10rem;
+}
+
+.footer__infos{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 0 2rem 2rem 2rem;
+}
+
+.infos{
+    display: flex;
+    flex-direction: column;
+    row-gap: 0.5rem;
+}
+
+footer p, .infos__icons{
+    color: rgba(255, 255, 255, 0.5);
+}
+
+
+.copyright{
+    margin-top: 1rem;
+    text-align: center;
+}

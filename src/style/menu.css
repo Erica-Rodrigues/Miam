@@ -1,0 +1,66 @@
+.section__menu{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 5rem;
+    height: 100vh;
+}
+
+.menu__content{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+.menu-content__nav{
+    width: 40%;
+}
+
+.content-nav__list{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-list__item{
+    list-style: none;
+    & :hover{
+        color: #40E0D0;
+    }
+}
+
+.item__link{
+    color: black;
+    text-decoration: underline;
+    text-underline-offset: 0.5rem;
+    font-size: 1rem;
+    border: none;
+    background: none;
+}
+
+.menu-content__plates{
+    display: flex;
+    flex-direction: row;
+    column-gap: 5rem;
+    padding-top: 5rem;
+}
+
+.plate__info{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    row-gap: 0.5rem;
+}
+
+.img__plate{
+    width: 300px;
+}
+
+.plate-info__price{
+    color: #40E0D0;
+    font-weight: bold;
+}
+

@@ -1,0 +1,68 @@
+.darkMode{
+    background-color: black;
+    color: white;
+}
+
+.darkMode .header__navigation{
+    background-color: black;
+}
+
+.darkMode a{
+    color: white;
+}
+
+.darkMode header{
+    background-color: rgb(22, 26, 29);
+    color: white;
+}
+
+.darkMode .section__why{
+    background-color: rgb(22, 26, 29);
+}
+
+.darkMode .content__cards{
+    background-color: black;
+}
+
+.darkMode .section__testimonial{
+    background-color: rgb(22, 26, 29);
+}
+
+.darkMode .section__chefs{
+    background-color: rgb(22, 26, 29);
+}
+
+.darkMode .content-card__text{
+   background-color: black;
+}
+
+.darkMode .booktable-content__form{
+    background-color: rgb(22, 26, 29);
+}
+
+.darkMode .section__galery{
+    background-color: rgb(22, 26, 29);
+}
+
+.darkMode .content__infos{
+    background-color: rgb(22, 26, 29);
+}
+
+.darkMode .findus-content__form{
+    background-color: rgb(22, 26, 29);
+}
+
+.darkMode .modal__form{
+    /* color: black; */
+    background-color: black;
+
+}
+
+.darkMode .header__modal{
+    /*
+    * Created with https://www.css-gradient.com
+    * Gradient link: https://www.css-gradient.com/?c1=868686&c2=161a1d&gt=r&gd=dtl
+    */
+    background: rgba(134, 134, 134, 1.0);
+    background: radial-gradient(at left top, rgba(134, 134, 134, 1.0), rgba(22, 26, 29, 1.0));
+}

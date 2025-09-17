@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Miam.</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="./style/style.css">
+</head>
+<body>
+    <header >
+        <div class="header__navigation">
+            <h2 class="navigation__title">Miam.</h2>
+            <nav class="navigation__menu">
+                <ul class="menu__list">
+                    <li class="list__item">
+                        <a href="./index.html" class="list-item__link">Home</a>
+                    </li>
+                    <li class="list__item">
+                        <a href="" class="list-item__link">About</a>
+                    </li>
+                    <li class="list__item">
+                        <a href="" class="list-item__link">Menu</a>
+                    </li>
+                    <li class="list__item">
+                        <a href="" class="list-item__link">Events</a>
+                    </li>
+                    <li class="list__item">
+                        <a href="" class="list-item__link">Chefs</a>
+                    </li>
+                    <li class="list__item">
+                        <a href="" class="list-item__link">Gallery</a>
+                    </li>
+                    <li class="list__item">
+                        <a href="" class="list-item__link">Contact</a>
+                    </li>
+                </ul>
+            </nav>
+            <button class="btn" onclick="openModal()">Book a table</button>
+            <button class="btn" onclick="changeTheme()">Changer thème</button>
+        </div>
+        <div class="header__hero">
+            <div class="hero__content">
+                <h1 class="hero-content__title">enjoy your healthy <br> delicious food</h1>
+                <p class="hero-content__p">
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit.<br> 
+                    Recusandae, repellendus veritatis! Distinctio, labore commodi.
+                </p>
+                <div class="hero-content__buttons">
+                    <button class="btn bookTable">Book a table</button>
+                    <button class="hero__video"><i class="fa-regular fa-circle-play hero"></i>Watch Video</button>
+                </div>
+            </div>
+            <img src="./img/hero-img.png" alt="plat" class="hero__img">
+        </div>
+
+        <div class="header__modal hidden">
+            <div class="modal__form">
+                <div class="form__header">
+                    <button type="button" class="closeModal" onclick="closeModal()"><i class="fa-solid fa-xmark"></i></button>
+                </div>
+
+                <form action="" method="post" class="form login">
+                    <h2 class="form__title">Login</h2>
+                    <label for="pseudo">Pseudo</label>
+                    <input type="text" name="pseudo" class="form__input__modal">
+                    <label for="mdp">Mot de passe</label>
+                    <input type="password" name="mdp" class="form__input__modal">
+                    <button type="button" class="btn modal">Login</button>
+                </form>
+
+                <form action="" method="post" class="form signup">
+                    <h2 class="form__title">S'inscrire</h2>
+                    <label for="pseudo">Pseudo</label>
+                    <input type="text" name="pseudo" class="form__input__modal">
+                    <label for="mdp">Mot de passe</label>
+                    <input type="password" name="mdp" class="form__input__modal">
+                    <label for="confirmation">Confirmater le mot de passe</label>
+                    <input type="password" name="confirmation" class="form__input__modal">
+                    <button type="button" class="btn modal" >S'inscrire</button>
+                </form>
+            </div>
+            <div class="formInscription">
+                <p>Vous n'avez pas de compte ?</p>
+                <button type="button" class="btnFormInscri" onclick="switchForm()">Inscrivez-vous</button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="section__about">
+            <h3 class="subTitle">About us</h3>
+            <h2 class="title">Learn more <span class="title__span">About us</span></h2>
+            <div class="about__content">
+                <div class="about-content__img">
+                    <div class="img__booktable">
+                        <h2>Book a table</h2>
+                        <p>+ 1550 483344 55</p>
+                    </div>
+                </div>
+                <div class="about-content__content">
+                    <div class="content-content__text">
+                        <p>
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+                            Iure aliquid laborum pariatur illum adipisci. 
+                            Quam harum dolorum reprehenderit eveniet nemo.
+                            <br><br>
+                            <ul class="content-text__list">
+                                <li>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Fuga, ad.</li>
+                                <li>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Fuga, ad.</li>
+                                <li>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Fuga, ad.</li>
+                            </ul>
+                            Lorem ipsum dolor, sit amet consectetur adipisicing elit. 
+                            Quaerat quis inventore cum? Delectus nostrum placeat aliquam et itaque sint expedita!
+                            <br><br>
+                            Lorem ipsum dolor, sit amet consectetur adipisicing elit. Pariatur aut excepturi voluptatibus 
+                            laudantium suscipit labore, voluptatum temporibus omnis aliquam nam consequuntur ullam adipisci 
+                            doloremque ut ad illum eos deserunt atque perspiciatis doloribus quo mollitia quam quae! Fugit nam 
+                            deleniti quos, reprehenderit repudiandae pariatur harum cum.
+                        </p>
+                    </div>
+                    <div class="content-content__img">
+                        <div class="img__icon__video">
+                            <i class="fa-solid fa-circle-play content__video"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section__why">
+            <div class="why__content">
+
+                <div class="content__maincard">
+                    <h2>Why choose Miam ?</h2>
+                    <p>
+                        Lorem ipsum dolor sit amet consectetur, adipisicing 
+                        elit. Ab nihil porro sunt id error voluptatibus cum 
+                        impedit repudiandae facere, hic, tempore minus reprehenderit 
+                        ipsa! Dolorum obcaecati architecto laboriosam blanditiis, 
+                        atque fuga corporis deleniti reprehenderit rerum modi perferendis 
+                        fugit eligendi quia ad sunt fugiat iusto sequi laborum, harum 
+                        temporibus odio error.
+                    </p>
+                    <button class="maincard__btn">Learn More</button>
+                </div>
+                <div class="content__cards">
+                    <div class="cards__icon">
+                        <i class="fa-solid fa-square-poll-vertical"></i>
+                    </div>
+                    <h3>Lorem ipsum dolor sit amet consectetur adipisicing elit.</h3>
+                    <p>
+                        Lorem ipsum dolor sit amet, consectetur 
+                        adipisicing elit. Dolores error nesciunt 
+                        vitae omnis corrupti, perferendis assumenda. 
+                        Rem illo adipisci fuga?
+                    </p>
+                </div>
+                <div class="content__cards">
+                    <div class="cards__icon">
+                        <i class="fa-regular fa-gem"></i>
+                    </div>
+                    <h3>Lorem ipsum dolor sit amet consectetur adipisicing elit.</h3>
+                    <p>
+                        Lorem ipsum dolor sit amet, consectetur 
+                        adipisicing elit. Dolores error nesciunt 
+                        vitae omnis corrupti, perferendis assumenda. 
+                        Rem illo adipisci fuga?
+                    </p>
+                </div>
+                <div class="content__cards">
+                    <div class="cards__icon">
+                        <i class="fa-solid fa-tents"></i>
+                    </div>
+                    <h3>Lorem ipsum dolor sit amet consectetur adipisicing elit.</h3>
+                    <p>
+                        Lorem ipsum dolor sit amet, consectetur 
+                        adipisicing elit. Dolores error nesciunt 
+                        vitae omnis corrupti, perferendis assumenda. 
+                        Rem illo adipisci fuga?
+                    </p>
+                </div>
+            </div>
+            <div class="why__footer">
+                <div class="why-footer__content">
+                    <div class="why-footer__stat">
+                        <h3>232</h3>
+                        <p>Clients</p>
+                    </div>
+                    <div class="why-footer__stat">
+                        <h3>531</h3>
+                        <p>Projects</p>
+                    </div>
+                    <div class="why-footer__stat">
+                        <h3>1432</h3>
+                        <p>Hours of Support</p>
+                    </div>
+                    <div class="why-footer__stat">
+                        <h3>32</h3>
+                        <p>Workers</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section__menu">
+            <h3 class="subTitle">About us</h3>
+            <h2 class="title">Learn more <span class="title__span">About us</span></h2>
+            <div class="menu__content">
+                <div class="menu-content__nav">
+                    <ul class="content-nav__list">
+                        <li class="nav-list__item">
+                            <button type="button" class="item__link" onclick="starter()">Starter</button>
+                        </li>
+                        <li class="nav-list__item">
+                            <button type="button" class="item__link" onclick="breakfast()">Breakfast</button>
+                        </li>
+                        <li class="nav-list__item">
+                            <button type="button" class="item__link" onclick="lunch()">Lunch</button>
+                        </li>
+                        <li class="nav-list__item">
+                            <button type="button" class="item__link" onclick="dinner()">Dinner</button>
+                        </li>
+                    </ul>
+                </div>
+                <div>
+                    <div class="menu-content__plates">
+                        <div class="plate__info">
+                            <img src="./img/menu/menu-item-1.png" alt="" class="img__plate plate1">
+                            <h3>Lorem.</h3>
+                            <p>Lorem, ipsum dolor.</p>
+                            <p class="plate-info__price plate1">$14,95</p>
+                        </div>
+                        <div class="plate__info">
+                            <img src="./img/menu/menu-item-2.png" alt="" class="img__plate plate2">
+                            <h3>Lorem.</h3>
+                            <p>Lorem, ipsum dolor.</p>
+                            <p class="plate-info__price plate2">$8,99</p>
+                        </div>
+                        <div class="plate__info">
+                            <img src="./img/menu/menu-item-3.png" alt="" class="img__plate plate3">
+                            <h3>Lorem.</h3>
+                            <p>Lorem, ipsum dolor.</p>
+                            <p class="plate-info__price plate3">$8,99</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section__testimonial">
+            <h3 class="subTitle">About us</h3>
+            <h2 class="title">Learn more <span class="title__span">About us</span></h2>
+            <div class="testimonial__slide">
+                <div class="testimonial-slide__content current">
+                    <div class="content__text">
+                        <p>
+                            <i class="fa-solid fa-quote-left"></i>
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Provident quia, voluptatem eius quis aut eum nulla ullam itaque laudantium reiciendis! Similique aliquid facilis ea.
+                            <i class="fa-solid fa-quote-right"></i>
+                        </p>
+                        <p class="slide-content__nom">Jenas Karlis</p>
+                        <p class="slide-content__nom">faezafze</p>
+                        <div class="rating">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                    </div>
+                    <div class="slide-content__img">
+                        <img src="./img/testimonials/testimonials-1.jpg" alt="testimonial person photo" class="content__img">
+                    </div>
+                </div>
+
+                <div class="testimonial-slide__content ">
+                    <div class="content__text">
+                        <p>
+                            <i class="fa-solid fa-quote-left"></i>
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Est odio praesentium, dolor pariatur unde vitae natus, labore ut ipsa ex aperiam ratione, impedit eveniet.
+                            <i class="fa-solid fa-quote-right"></i>
+                        </p>
+                        <p class="slide-content__nom">Jenas Karlis</p>
+                        <p class="slide-content__nom">faezafze</p>
+                        <div class="rating">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                    </div>
+                    <div class="slide-content__img">
+                        <img src="./img/testimonials/testimonials-2.jpg" alt="testimonial person photo" class="content__img">
+                    </div>
+                </div>
+
+                <div class="testimonial-slide__content ">
+                    <div class="content__text">
+                        <p>
+                            <i class="fa-solid fa-quote-left"></i>
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Reprehenderit eveniet inventore eos quibusdam assumenda deserunt? Et veritatis, repellat eveniet fugit harum sed eaque minima?
+                            <i class="fa-solid fa-quote-right"></i>
+                        </p>
+                        <p class="slide-content__nom">Jenas Karlis</p>
+                        <p class="slide-content__nom">faezafze</p>
+                        <div class="rating">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                    </div>
+                    <div class="slide-content__img">
+                        <img src="./img/testimonials/testimonials-3.jpg" alt="testimonial person photo" class="content__img">
+                    </div>
+                </div>
+
+                <div class="testimonial-slide__content ">
+                    <div class="content__text">
+                        <p>
+                            <i class="fa-solid fa-quote-left"></i>
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Corporis voluptate exercitationem perferendis et quo nobis neque totam, veritatis est facere! Soluta enim officia ducimus!
+                            <i class="fa-solid fa-quote-right"></i>
+                        </p>
+                        <p class="slide-content__nom">Jenas Karlis</p>
+                        <p class="slide-content__nom">faezafze</p>
+                        <div class="rating">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                    </div>
+                    <div class="slide-content__img">
+                        <img src="./img/testimonials/testimonials-4.jpg" alt="testimonial person photo" class="content__img">
+                    </div>
+                </div>
+
+                <div class="slide__dots">
+                    <span class="dot active" onclick="changeSlide(0)"></span>
+                    <span class="dot" onclick="changeSlide(1)"></span>
+                    <span class="dot" onclick="changeSlide(2)"></span>
+                    <span class="dot" onclick="changeSlide(3)"></span>
+                </div>
+            </div>
+        </section>
+
+        <section class="section__events">
+            <h3 class="subTitle">About us</h3>
+            <h2 class="title">Learn more <span class="title__span">About us</span></h2>
+            <div class="events__content">
+                <img src="./img/events-1.jpg" alt="" class="event">
+                <img src="./img/events-2.jpg" alt="" class="event">
+                <img src="./img/events-3.jpg" alt="" class="event">
+            </div>
+        </section>
+
+        <section class="section__chefs">
+            <h3 class="subTitle">About us</h3>
+            <h2 class="title">Learn more <span class="title__span">About us</span></h2>
+            <div class="chefs__content">
+                <div class="chefs-content__card">
+                    <img src="./img/chefs/chefs-1.jpg" alt="chef picture" class="card__photo">
+                    <div class="content-card__icons">
+                        <i class="fa-brands fa-twitter"></i>
+                        <i class="fa-brands fa-facebook"></i>
+                        <i class="fa-brands fa-instagram"></i>
+                        <i class="fa-brands fa-linkedin"></i>
+                    </div>
+                    <div class="content-card__text">
+                        <h3>Walter White</h3>
+                        <p>Master Chef</p>
+                        <p>
+                            Lorem ipsum dolor sit amet consectetur, adipisicing elit. Quibusdam reiciendis, deleniti 
+                            repellendus excepturi soluta accusamus placeat cum eum fugit ratione rerum tenetur. 
+                            Mollitia, exercitationem facere.
+                        </p>
+                    </div>
+                </div>
+                <div class="chefs-content__card">
+                    <img src="./img/chefs/chefs-2.jpg" alt="chef picture" class="card__photo">
+                    <div class="content-card__icons">
+                        <i class="fa-brands fa-twitter"></i>
+                        <i class="fa-brands fa-facebook"></i>
+                        <i class="fa-brands fa-instagram"></i>
+                        <i class="fa-brands fa-linkedin"></i>
+                    </div>
+                    <div class="content-card__text">
+                        <h3>Walter White</h3>
+                        <p>Master Chef</p>
+                        <p>
+                            Lorem ipsum dolor sit amet consectetur, adipisicing elit. Quibusdam reiciendis, deleniti 
+                            repellendus excepturi soluta accusamus placeat cum eum fugit ratione rerum tenetur. 
+                            Mollitia, exercitationem facere.
+                        </p>
+                    </div>
+                </div>
+                <div class="chefs-content__card">
+                    <img src="./img/chefs/chefs-3.jpg" alt="chef picture" class="card__photo">
+                    <div class="content-card__icons">
+                        <i class="fa-brands fa-twitter"></i>
+                        <i class="fa-brands fa-facebook"></i>
+                        <i class="fa-brands fa-instagram"></i>
+                        <i class="fa-brands fa-linkedin"></i>
+                    </div>
+                    <div class="content-card__text">
+                        <h3>Walter White</h3>
+                        <p>Master Chef</p>
+                        <p>
+                            Lorem ipsum dolor sit amet consectetur, adipisicing elit. Quibusdam reiciendis, deleniti 
+                            repellendus excepturi soluta accusamus placeat cum eum fugit ratione rerum tenetur. 
+                            Mollitia, exercitationem facere.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section__booktable">
+            <h3 class="subTitle">About us</h3>
+            <h2 class="title">Learn more <span class="title__span">About us</span></h2>
+            <div class="booktable__content">
+                <img src="./img/reservation.jpg" alt="breakfast table" class="booktable-content__img">
+                <form action="" class="booktable-content__form">
+                    <input type="text" name="nom" placeholder="Your Name" class="booktable-content__input">
+                    <input type="email" name="email" placeholder="Your Email" class="booktable-content__input">
+                    <input type="tel" name="tel" placeholder="Your Phone" class="booktable-content__input">
+                    <input type="date" placeholder="Date" class="booktable-content__input">
+                    <input type="time" placeholder="Time" class="booktable-content__input">
+                    <input type="number" placeholder="#of People" class="booktable-content__input">
+                    <textarea name="message" class="booktable-content__textarea">Message</textarea>
+                    <button class="btn">Book a table</button>
+                </form>
+            </div>
+        </section>
+
+        <!-- <section class="section__galery">
+            <h3 class="subTitle">About us</h3>
+            <h2 class="title">Learn more <span class="title__span">About us</span></h2>
+            <div class="galery__wrapper">
+                <button class="prev">&#10094;</button>
+                <div class="galery__content" id="carousel">
+                    <div class="galery-content__slide fade">
+                        <img src="./img/gallery/gallery-1.jpg" alt="picture restaurant" class="content-slide__img">
+                    </div>
+                    <div class="galery-content__slide fade">
+                        <img src="./img/gallery/gallery-2.jpg" alt="picture restaurant" class="content-slide__img">
+                    </div>
+                    <div class="galery-content__slide fade">
+                        <img src="./img/gallery/gallery-3.jpg" alt="picture restaurant" class="content-slide__img">
+                    </div>
+                    <div class="galery-content__slide fade">
+                        <img src="./img/gallery/gallery-4.jpg" alt="picture restaurant" class="content-slide__img">
+                    </div>
+                    <div class="galery-content__slide fade">
+                        <img src="./img/gallery/gallery-5.jpg" alt="picture restaurant" class="content-slide__img">
+                    </div>
+                    <div class="galery-content__slide fade">
+                        <img src="./img/gallery/gallery-6.jpg" alt="picture restaurant" class="content-slide__img">
+                    </div>
+                    <div class="galery-content__slide fade">
+                        <img src="./img/gallery/gallery-7.jpg" alt="picture restaurant" class="content-slide__img">
+                    </div>
+                    <div class="galery-content__slide fade">
+                        <img src="./img/gallery/gallery-8.jpg" alt="picture restaurant" class="content-slide__img">
+                    </div>
+                </div>
+                <button class="next">&#10095;</button>
+            </div>
+
+        </section> -->
+
+        <section class="section__findus">
+            <h3 class="subTitle">About us</h3>
+            <h2 class="title">Learn more <span class="title__span">About us</span></h2>
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3024.3614657904045!2d-74.00871262375301!3d40.71005857139381!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c25a22a3bda30d%3A0xb89d1fe6bc499443!2sDowntown.%20Conference%20Center!5e0!3m2!1sfr!2sbe!4v1748124480095!5m2!1sfr!2sbe" width="800" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            <div class="findus__content">
+                <div class="findus-content__infos">
+                    <div class="content__infos">
+                        <div class="content-infos__icon">
+                            <i class="fa-regular fa-map"></i>
+                        </div>
+                        <div class="content-infos__text">
+                            <h2>Adress</h2>
+                            <p>Lorem ipsum dolor sit amet.</p>
+                        </div>
+                    </div>
+                    <div class="content__infos">
+                        <div class="content-infos__icon">
+                            <i class="fa-regular fa-phone"></i>
+                        </div>
+                        <div class="content-infos__text">
+                            <h2>Call Us</h2>
+                            <p>Lorem ipsum dolor sit amet.</p>
+                        </div>
+                    </div>
+                    <div class="content__infos">
+                        <div class="content-infos__icon">
+                            <i class="fa-regular fa-envelope"></i>
+                        </div>
+                        <div class="content-infos__text">
+                            <h2>Email Us</h2>
+                            <p>Lorem ipsum dolor sit amet.</p>
+                        </div>
+                    </div>
+                    <div class="content__infos">
+                        <div class="content-infos__icon">
+                            <i class="fa-regular fa-clock"></i>
+                        </div>
+                        <div class="content-infos__text">
+                            <h2>Opening Hours</h2>
+                            <p>Lorem ipsum dolor sit amet.</p>
+                        </div>
+                    </div>
+                </div>
+                <form action="" class="findus-content__form">
+                    <input type="text" placeholder="Your name" class="content-form__input">
+                    <input type="email" placeholder="Your email" class="content-form__input">
+                    <input type="text" placeholder="Subject" class="content-form__subject">
+                    <textarea name="message" class="content-form__textarea" placeholder="Message"></textarea>
+                    <button type="button" class="btn">Send Message</button>
+                </form>
+            </div>
+        </section>
+        
+    </main>
+
+    <footer>
+        <div class="footer__infos">
+            <div class="infos">
+                <h3><i class="fa-solid fa-location-dot"></i> Adress</h3>
+                <p>Lorem, ipsum dolor.</p>
+            </div>
+            <div class="infos">
+                <h3><i class="fa-solid fa-phone"></i> Reservation</h3>
+                <p>Lorem, ipsum dolor.</p>
+            </div>
+            <div class="infos">
+                <h3><i class="fa-solid fa-clock"></i> Opening Hours</h3>
+                <p>Lorem, ipsum dolor.</p>
+            </div>
+            <div class="infos">
+                <h3><i class="fa-solid fa-location-dot"></i> Follow Us</h3>
+                <div class="infos__icons">
+                    <i class="fa-brands fa-twitter"></i>
+                    <i class="fa-brands fa-facebook"></i>
+                    <i class="fa-brands fa-instagram"></i>
+                    <i class="fa-brands fa-linkedin"></i>
+                </div>
+            </div>
+        </div>
+        <hr>
+        <p class="copyright">&copyCopyright Miam</p>
+    </footer>
+
+    <script src="./js/modal.js"></script>
+    <script src="./js/theme.js"></script>
+    <script src="./js/menu.js"></script>
+    <script src="./js/testimonial.js"></script>
+    <script src="./js/galery.js"></script>
+</body>
+</html>
